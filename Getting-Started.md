@@ -4,7 +4,6 @@
 
 Go to [`https://code.visualstudio.com/api/get-started/your-first-extension`](https://code.visualstudio.com/api/get-started/your-first-extension) and copy paste command 
 
-.
 
 ```jsx
 npm install -g yo generator-code
@@ -16,7 +15,7 @@ Now do run `yo code` and name the extension. And do everything as said in termin
 
 This will build the project
 
-![Getting%20Started%20bcf22be583ac4946b35ce40c006df4dc/Screenshot_2021-02-10_at_20.34.20.png](Getting%20Started%20bcf22be583ac4946b35ce40c006df4dc/Screenshot_2021-02-10_at_20.34.20.png)
+<img width="157" alt="Screenshot_2021-02-10_at_20 34 20" src="https://user-images.githubusercontent.com/55349036/107898875-c6d89f80-6f34-11eb-866e-f579f12701c8.png">
 
 The main place we will write the code is in `src/extensions.ts` 
 
