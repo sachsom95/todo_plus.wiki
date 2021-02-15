@@ -477,4 +477,4 @@ Now if we run npm watch and run helloWorld it should show Hello in H1 tags.
 
 Final file structure will look like this
 
-![Svelt%20Configuration%20802c889d140d407290cf77348d0df33a/Screenshot_2021-02-15_at_01.52.07.png](Svelt%20Configuration%20802c889d140d407290cf77348d0df33a/Screenshot_2021-02-15_at_01.52.07.png)
+<img width="224" alt="Screenshot_2021-02-15_at_01 52 07" src="https://user-images.githubusercontent.com/55349036/107898846-baecdd80-6f34-11eb-9154-4b9bf8cc0aad.png">
