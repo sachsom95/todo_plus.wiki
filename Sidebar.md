@@ -210,8 +210,7 @@ const app = new App({
 
 export default app;
 ```
-
-Next in components fo make a 'Sidebar.svelte' and maybe add a small <h1> tag with some content and a style tag like <style> div{color:pink}</style> and run npm watch to compile new files now in out/compiled there will css and js files.
+Next in components fo make a 'Sidebar.svelte' and maybe add a small `<h1>` tag with some content and a style tag like `<style> div{color:pink}</style>` and run npm watch to compile new files now in out/compiled there will css and js files.
 
 > So new versions of rollup will not generate css so you can use this versions
 "rollup": "^2.3.4",
